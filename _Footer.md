@@ -1,0 +1,1 @@
+(C) 2018 apple502j [Copyright Information](https://github.com/apple502j/MWSyntaxChecker/blob/master/LICENSE)
